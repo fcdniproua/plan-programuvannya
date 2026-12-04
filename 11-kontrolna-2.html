@@ -269,6 +269,8 @@ footer{margin-top:44px; padding-top:20px; border-top:1px solid var(--line); colo
 .method{font-family:"JetBrains Mono",monospace; font-size:.66rem; letter-spacing:.06em; color:var(--amber);
   margin-top:6px; text-transform:uppercase}
 .q-body > p.task-q{font-weight:500}
+.rep{font-family:"JetBrains Mono",monospace; font-size:.62rem; letter-spacing:.08em; text-transform:uppercase;
+  color:var(--amber); background:var(--amber-bg); border-radius:5px; padding:2px 7px; margin-left:6px; white-space:nowrap}
 .why{margin-top:10px; font-size:.9rem; color:var(--ink-2)}
 .why b{font-family:"JetBrains Mono",monospace; font-size:.62rem; letter-spacing:.1em; text-transform:uppercase;
   color:var(--amber); display:block; margin-bottom:4px}
@@ -279,13 +281,13 @@ footer{margin-top:44px; padding-top:20px; border-top:1px solid var(--line); colo
   <header>
     <p class="eyebrow">Після 17 занять · масиви, заняття 14–17</p>
     <h1>Контрольна після 17 занять</h1>
-    <p class="lead">Зріз по всьому модулю масивів: від пошуку максимуму до асоціативних масивів, сортування й готових функцій. Минулого разу логіка відставала від синтаксису, тому тут, крім теорії й практики, окремо оцінюються читання коду в уяві та логічні задачі без коду. Сума, як і минулого разу, з 50 — результати можна порівнювати напряму.</p>
+    <p class="lead">Зріз по всьому модулю масивів: від пошуку максимуму до асоціативних масивів, сортування й готових функцій. Минулого разу логіка відставала від синтаксису, тому тут, крім теорії й практики, окремо оцінюються читання коду в уяві та логічні задачі без коду. Три питання теорії повторюють ключові з першої контрольної, щоб побачити, чи закрились тодішні теми. Максимум 56 балів; з першою контрольною сторінка порівнює у відсотках.</p>
 
     <div class="score">
       <div class="score-top">
         <div class="stats">
-          <div class="stat"><b id="s-total">0</b><span>балів із 50</span></div>
-          <div class="stat"><b id="s-oral">0 / 18</b><span>теорія</span></div>
+          <div class="stat"><b id="s-total">0</b><span>балів із 56</span></div>
+          <div class="stat"><b id="s-oral">0 / 24</b><span>теорія</span></div>
           <div class="stat"><b id="s-trace">0 / 6</b><span>читання коду</span></div>
           <div class="stat"><b id="s-logic">0 / 6</b><span>логіка</span></div>
           <div class="stat"><b id="s-prac">0 / 20</b><span>практика</span></div>
@@ -294,7 +296,7 @@ footer{margin-top:44px; padding-top:20px; border-top:1px solid var(--line); colo
         <div class="verdict" id="s-verdict">—<small id="s-hint">Відмічайте відповіді під час перевірки</small></div>
       </div>
       <div class="bar"><div id="s-bar"></div></div>
-      <p class="prev">Контрольна №1: <b>37 / 50</b> · теорія 80% · практика 65% · <span id="s-cmp">зараз —</span></p>
+      <p class="prev">Контрольна №1: <b>37 / 50 (74%)</b> · теорія 80% · практика 65% · <span id="s-cmp">зараз —</span></p>
       <div class="gaps" id="s-gaps"></div>
     </div>
 
@@ -313,7 +315,7 @@ footer{margin-top:44px; padding-top:20px; border-top:1px solid var(--line); colo
     <p>Два заняття, як і минулого разу. Перше — теорія, читання коду й логіка, друге — практика. Нового матеріалу цього тижня немає, а 18-те заняття, яке ви пропустили, якраз піде після контрольної.</p>
     <div class="os">
       <div>
-        <h3>Перше заняття · 50–60 хв</h3>
+        <h3>Перше заняття · 60–70 хв</h3>
         <ol>
           <li>Теорія: питання вголос, відповідь словами, текст не показувати</li>
           <li>Читання коду: код показати на екрані, він каже вивід, нічого не запускаючи. Записувати на папірці можна</li>
@@ -347,7 +349,7 @@ footer{margin-top:44px; padding-top:20px; border-top:1px solid var(--line); colo
   </section>
 
   <h2 class="sect-title">Теорія</h2>
-  <p class="sect-sub">Девʼять питань, 18 балів. Зірочкою позначені ключові: якщо провалені вони, до функцій рухатись зарано, хоч би якою була сума.</p>
+  <p class="sect-sub">Дванадцять питань, 24 бали. Девʼять — про масиви, три останні — повтор ключових питань з першої контрольної. Зірочкою позначені ключові: якщо провалені вони, до функцій рухатись зарано, хоч би якою була сума.</p>
   <section id="oral"></section>
 
   <h2 class="sect-title">Читання коду</h2>
@@ -439,6 +441,32 @@ const DATA = {
 "lesson": "заняття 17",
 "q": "Що повертає <code>explode(',', \"12,9,11\")</code> і навіщо <code>implode</code>? Чому, знаючи <code>array_sum</code> і <code>max</code>, ми два тижні писали їх руками?",
 "expect": "<code>explode</code> розбиває рядок на масив рядків <code>[\"12\", \"9\", \"11\"]</code>, <code>implode</code> склеює масив у рядок через роздільник. Друга половина — головна: щоб розуміти, що функція робить усередині, і вміти написати схоже самому, коли готової не буде. Перевірка з журналу: «а зможеш написати array_sum сам?»"
+},
+{
+"n": 10,
+"tag": "Повтор: == і ===",
+"key": true,
+"rep": 9,
+"lesson": "заняття 8",
+"q": "У чому різниця між <code>==</code> і <code>===</code>? Який із них треба писати — і що це має спільного з третім параметром <code>true</code> в <code>in_array</code>?",
+"expect": "<code>==</code> порівнює тільки значення й сам перетворює типи, <code>===</code> — ще й тип. Писати завжди <code>===</code>. Друга половина — звʼязок з масивами: <code>true</code> в <code>in_array</code> вмикає таке саме строге порівняння, тому число 8 не знайдеться серед рядків з <code>explode</code>. Якщо першу половину пояснив, а звʼязку не побачив — 1 бал."
+},
+{
+"n": 11,
+"tag": "Повтор: порядок умов",
+"key": true,
+"rep": 10,
+"lesson": "заняття 7",
+"q": "Перевірка оцінок: спершу <code>if ($score &gt; 60)</code> — «задовільно», потім <code>elseif ($score &gt; 90)</code> — «відмінно». Що отримає учень з 95 балами і чому PHP не попередить про помилку?",
+"expect": "«Задовільно»: спрацьовує перша ж умова, що підійшла, решта не перевіряються. Помилки немає, бо код синтаксично правильний — неправильна логіка. Правило: від найсуворішої умови до найменш суворої."
+},
+{
+"n": 12,
+"tag": "Повтор: три частини циклу",
+"rep": 12,
+"lesson": "заняття 9",
+"q": "З яких трьох частин складається будь-який цикл? Покажи їх у <code>for ($i = count($arr) - 1; $i &gt;= 0; $i--)</code> і скажи, що робить цей цикл.",
+"expect": "Початкове значення, умова, зміна лічильника. Тут: старт з останнього індексу, поки не дійшли до нуля, крок назад. Цикл обходить масив з кінця — як у задачі про перевертання масиву із заняття 14. Без зміни лічильника або з неправильною умовою — нескінченний цикл."
 }
 ],
 "TRACE": [
@@ -636,11 +664,11 @@ const DATA = {
 }
 ],
 "FINAL": [
-"<strong>Порівнюйте з контрольною №1, а не з ідеалом.</strong> Тоді було 37 з 50: теорія 80%, практика 65%. Дивіться в першу чергу, чи виросла практика, і чи логіка з читанням коду не нижча за теорію.",
-"<strong>43–50 балів.</strong> Масиви засвоєні. Робимо заняття 18 (map, filter, аналізатор класу) і переходимо до функцій за планом.",
-"<strong>34–42 бали.</strong> Норма. Перед заняттям 18 — пʼять хвилин на теми зі списку прогалин, далі за планом.",
-"<strong>25–33 бали.</strong> Перед заняттям 18 одне повторювальне: по одному завданню на кожну провалену тему зі старих домашок, заново й без підказок.",
-"<strong>До 24 балів.</strong> До функцій зарано: вони побудовані на масивах. Повторити заняття 14–16 у швидшому темпі, з новими даними для тих самих задач.",
+"<strong>Порівнюйте з контрольною №1, а не з ідеалом.</strong> Тоді було 37 з 50, тобто 74%: теорія 80%, практика 65%. Зараз максимум 56, тому порівнюйте відсотки — сторінка рахує їх сама. Три питання теорії — повтор ключових з першої контрольної: якщо тоді вони були провалені, а зараз ні, тема закрилась. Дивіться в першу чергу, чи виросла практика, і чи логіка з читанням коду не нижча за теорію.",
+"<strong>48–56 балів (від 86%).</strong> Масиви засвоєні. Робимо заняття 18 (map, filter, аналізатор класу) і переходимо до функцій за планом.",
+"<strong>38–47 балів (68–85%).</strong> Норма. Перед заняттям 18 — пʼять хвилин на теми зі списку прогалин, далі за планом.",
+"<strong>28–37 балів (50–67%).</strong> Перед заняттям 18 одне повторювальне: по одному завданню на кожну провалену тему зі старих домашок, заново й без підказок.",
+"<strong>До 27 балів.</strong> До функцій зарано: вони побудовані на масивах. Повторити заняття 14–16 у швидшому темпі, з новими даними для тих самих задач.",
 "<strong>Логіка й читання коду разом нижче 7 з 12</strong> при нормальній теорії — та сама картина, що минулого разу. Тоді лишаємо логічну задачу на кожному занятті й додаємо «що виведе цей код» у розминку: читати код в уяві — це й є покрокове мислення.",
 "<strong>Завдання 1 і 5 важать більше за суму.</strong> В обох є нова для нього частина (серія морозів, нічия). Якщо він впорався з усім знайомим, але застряг саме там — проблема не в PHP, а в розкладанні задачі. Відмітка про план кроками в критеріях саме для цього."
 ]
@@ -686,7 +714,7 @@ const DATA = {
         <span class="q-num">${q.n}</span>
         <div class="q-body">
           <p>${q.q}${q.key ? ' <i style="color:var(--accent); font-style:normal">★</i>' : ''}</p>
-          <div class="q-tag"><i>${esc(q.tag)}</i> · ${esc(q.lesson)}</div>
+          <div class="q-tag"><i>${esc(q.tag)}</i> · ${esc(q.lesson)}${q.rep ? `<span class="rep">контрольна №1 · питання ${q.rep}</span>` : ""}</div>
           ${three("o", q.n, ["пояснив","частково","не згадав"])}
           <details>
             <summary>Що має прозвучати</summary>
@@ -756,7 +784,7 @@ const DATA = {
   document.getElementById("final-list").innerHTML = FINAL.map(x=>`<li>${x}</li>`).join("");
 
   const GROUPS = [
-    {kind:"o", list:ORAL,     id:"s-oral",  max:18, gapAt:1},
+    {kind:"o", list:ORAL,     id:"s-oral",  max:24, gapAt:1},
     {kind:"t", list:TRACE,    id:"s-trace", max:6,  gapAt:1},
     {kind:"l", list:LOGIC,    id:"s-logic", max:6,  gapAt:1},
     {kind:"p", list:PRACTICE, id:"s-prac",  max:20, gapAt:2},
@@ -788,15 +816,15 @@ const DATA = {
 
     document.getElementById("s-total").textContent = total;
     document.getElementById("s-done").textContent = done + " / 20";
-    document.getElementById("s-bar").style.width = (total / 50 * 100) + "%";
+    document.getElementById("s-bar").style.width = (total / 56 * 100) + "%";
 
     const cmp = document.getElementById("s-cmp");
     if (done === 20) {
       const pr = Math.round(sums.p / 20 * 100);
-      const th = Math.round(sums.o / 18 * 100);
-      const diff = total - 37;
-      cmp.textContent = "зараз теорія " + th + "% · практика " + pr + "% · " +
-        (diff > 0 ? "+" + diff : diff === 0 ? "без змін" : diff) + " до суми";
+      const th = Math.round(sums.o / 24 * 100);
+      const all = Math.round(total / 56 * 100);
+            cmp.textContent = "зараз теорія " + th + "% · практика " + pr + "% · " +
+        all + "% від максимуму (було 74%)";
     } else {
       cmp.textContent = "зараз — після оцінки всіх 20 пунктів";
     }
@@ -807,13 +835,13 @@ const DATA = {
     if (done < 20) {
       vEl.firstChild.textContent = done === 0 ? "—" : "Проміжно: " + total;
       hEl.textContent = "Оцінено " + done + " з 20 пунктів";
-    } else if (total >= 43) {
+    } else if (total >= 48) {
       vEl.firstChild.textContent = "Відмінно";
       hEl.textContent = "Заняття 18, далі функції за планом";
-    } else if (total >= 34) {
+    } else if (total >= 38) {
       vEl.firstChild.textContent = "Норма";
       hEl.textContent = "Прогалини проговорити перед заняттям 18";
-    } else if (total >= 25) {
+    } else if (total >= 28) {
       vEl.firstChild.textContent = "Є прогалини";
       hEl.textContent = "Одне повторювальне заняття перед 18-м";
     } else {
@@ -823,7 +851,7 @@ const DATA = {
 
     const think = (sums.t || 0) + (sums.l || 0);
     const allThink = TRACE.concat(LOGIC).every((q,i)=>marks[(i < TRACE.length ? "t" : "l") + q.n] !== undefined);
-    if (done === 20 && allThink && think < 7 && sums.o >= 12) {
+    if (done === 20 && allThink && think < 7 && sums.o >= 16) {
       hEl.textContent += ". Логіка знову відстає від теорії — лишаємо логічну задачу на кожному занятті";
     }
 
